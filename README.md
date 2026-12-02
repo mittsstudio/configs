@@ -21,6 +21,9 @@ pnpm check   # Biome on this repository, using its own preset
 Fixtures named `*-fail` must fail. They prove a preset's rules actually reach
 a project through `extends`.
 
+Start Claude Code in the repository root. From a subfolder it does not load
+`.claude/settings.json`, which keeps customer data away from agents.
+
 ## Releasing
 
 Merge pull requests with Conventional Commits titles. release-please keeps a
