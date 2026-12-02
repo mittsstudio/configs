@@ -5,11 +5,15 @@ updates:
   - package-ecosystem: npm
     directory: /
     schedule:
-      interval: weekly
+      interval: monthly
     # Matches the 30-day minimumReleaseAge pnpm enforces, so Dependabot never
     # proposes a version the install would reject.
     cooldown:
       default-days: 30
+    # Major versions are upgraded by hand, as a decision of their own.
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
     groups:
       minor-and-patch:
         update-types: [minor, patch]
@@ -20,6 +24,14 @@ updates:
   - package-ecosystem: github-actions
     directory: /
     schedule:
-      interval: weekly
+      interval: monthly
+    cooldown:
+      default-days: 30
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+    groups:
+      minor-and-patch:
+        update-types: [minor, patch]
     commit-message:
       prefix: ci
