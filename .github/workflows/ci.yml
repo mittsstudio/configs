@@ -16,6 +16,21 @@ jobs:
         with:
           node-version-file: package.json
           cache: pnpm
+      # GitHub's dependency graph finds nothing in a two-document lockfile, which
+      # pnpm 11 writes when it switches itself to the pinned pnpm 12.
+      - name: Check lockfile format
+        run: |
+          if grep -q '^---' pnpm-lock.yaml; then
+            echo "::error::pnpm-lock.yaml has more than one document. Upgrade your global pnpm to 12.15 or newer and reinstall."
+            exit 1
+          fi
+      - name: Check supply chain policy
+        run: |
+          age="$(pnpm config get minimumReleaseAge)"
+          if [ "$age" != "43200" ]; then
+            echo "::error::minimumReleaseAge is '$age', expected 43200. Include pnpm-policy.yaml in pnpm-workspace.yaml."
+            exit 1
+          fi
       - run: pnpm install --frozen-lockfile
       - run: pnpm check
       - run: pnpm test
