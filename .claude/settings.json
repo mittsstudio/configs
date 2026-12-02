@@ -27,7 +27,6 @@
       "Read(**/*.bak)",
       "Read(**/*.sqlite)",
       "Read(**/*.sqlite3)",
-      "Read(**/*.db)",
       "Read(**/.data/**)",
       "Read(~/.ssh/**)",
       "Read(~/.aws/**)",
