@@ -1,0 +1,7 @@
+{
+  "extends": "@mittsstudio/tsconfig/library.json",
+  "include": [
+    "*.ts",
+    "*.tsx"
+  ]
+}

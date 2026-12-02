@@ -1,0 +1,4 @@
+* text=auto eol=lf
+
+# Lockfile: collapsed in GitHub pull request diffs, still visible in git diff.
+pnpm-lock.yaml linguist-generated=true

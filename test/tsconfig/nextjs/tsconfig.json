@@ -1,0 +1,4 @@
+{
+  "extends": "@mittsstudio/tsconfig/nextjs.json",
+  "include": ["*.ts", "*.tsx"]
+}

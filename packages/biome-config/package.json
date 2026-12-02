@@ -1,0 +1,23 @@
+{
+  "name": "@mittsstudio/biome-config",
+  "version": "0.1.0",
+  "description": "Shared Biome config for Mitts Studio projects",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mittsstudio/configs.git",
+    "directory": "packages/biome-config"
+  },
+  "files": [
+    "config.json"
+  ],
+  "exports": {
+    "./biome": "./config.json"
+  },
+  "peerDependencies": {
+    "@biomejs/biome": "^2.6.4"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

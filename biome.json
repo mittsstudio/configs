@@ -1,0 +1,6 @@
+{
+  "extends": ["@mittsstudio/biome-config/biome"],
+  "files": {
+    "includes": ["**", "!!test/biome", "!!test/tsconfig"]
+  }
+}
