@@ -1,5 +1,7 @@
 # @mittsstudio/biome-config
 
+[![npm](https://img.shields.io/npm/v/@mittsstudio/biome-config)](https://www.npmjs.com/package/@mittsstudio/biome-config)
+
 Shared Biome config: formatting, the recommended lint rules and import sorting.
 
 ```sh
