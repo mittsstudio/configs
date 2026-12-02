@@ -30,6 +30,8 @@ updates:
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-major"]
+      # The studio's own pipelines: v1 moves by itself, and the repository is private.
+      - dependency-name: "mittsstudio/*"
     groups:
       minor-and-patch:
         update-types: [minor, patch]
