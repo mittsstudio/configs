@@ -6,6 +6,10 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    # Matches the 30-day minimumReleaseAge pnpm enforces, so Dependabot never
+    # proposes a version the install would reject.
+    cooldown:
+      default-days: 30
     groups:
       minor-and-patch:
         update-types: [minor, patch]
