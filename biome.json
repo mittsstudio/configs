@@ -1,6 +1,6 @@
 {
   "extends": ["@mittsstudio/biome-config/biome"],
   "files": {
-    "includes": ["**", "!!test/biome", "!!test/tsconfig"]
+    "includes": ["**", "!!test/biome", "!!test/tsconfig", "!**/CHANGELOG.md"]
   }
 }
