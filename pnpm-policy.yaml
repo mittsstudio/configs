@@ -1,0 +1,13 @@
+# Studio supply chain policy, managed in mittsstudio/standards. Needs pnpm 12.15
+# or newer, which engines.pnpm enforces: older versions ignore this file silently.
+
+# Refuse package versions younger than 30 days, transitive ones included.
+minimumReleaseAge: 43200
+minimumReleaseAgeStrict: true
+
+# Refuse a version published with weaker trust evidence than earlier ones.
+trustPolicy: no-downgrade
+
+# Keeps pnpm-lock.yaml a single document. With two, GitHub's dependency graph
+# finds no dependencies and security alerts go silent.
+pmOnFail: ignore

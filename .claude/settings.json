@@ -71,6 +71,7 @@
       "Edit(.claude/settings.json)",
       "Edit(.claude/settings.local.json)",
       "Edit(CLAUDE.md)",
+      "Edit(.claude/CLAUDE.md)",
       "Edit(AGENTS.md)"
     ],
     "disableBypassPermissionsMode": "disable"
