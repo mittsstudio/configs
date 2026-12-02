@@ -1,2 +1,6 @@
 packages:
   - packages/*
+
+# Supply-chain guard: refuse package versions younger than 30 days, in CI and
+# on every machine. Matches the Dependabot cooldown from mittsstudio/standards.
+minimumReleaseAge: 43200
