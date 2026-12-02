@@ -1,5 +1,9 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
   "permissions": {
     "deny": [
       "Read(**/.env)",
@@ -12,14 +16,19 @@
       "Read(**/*.p12)",
       "Read(**/*.pfx)",
       "Read(**/*.keystore)",
+      "Read(**/*.jks)",
+      "Read(**/*.p8)",
+      "Read(**/*service-account*.json)",
+      "Read(**/.npmrc)",
       "Read(**/id_rsa)",
       "Read(**/id_ed25519)",
       "Read(**/id_ecdsa)",
-      "Read(**/*.sql)",
       "Read(**/*.dump)",
+      "Read(**/*.bak)",
       "Read(**/*.sqlite)",
       "Read(**/*.sqlite3)",
       "Read(**/*.db)",
+      "Read(**/.data/**)",
       "Read(~/.ssh/**)",
       "Read(~/.aws/**)",
       "Read(~/.gnupg/**)",
@@ -32,11 +41,28 @@
       "Read(~/.claude/.credentials.json)",
       "Read(~/.config/anthropic/**)",
       "Read(~/.claude.json)",
+      "Read(~/.supabase/**)",
+      "Read(~/.railway/**)",
+      "Read(~/.config/sanity/**)",
+      "Read(~/Library/Application Support/com.vercel.cli/**)",
+      "Read(~/.local/share/com.vercel.cli/**)",
       "Read(~/.zsh_history)",
       "Read(~/.bash_history)",
       "Edit(~/.ssh/**)",
       "Edit(~/.aws/**)",
       "Edit(~/.config/gh/**)",
+      "Bash(supabase link:*)",
+      "Bash(supabase db dump:*)",
+      "Bash(supabase db push:*)",
+      "Bash(supabase db reset --linked:*)",
+      "Bash(psql:*)",
+      "Bash(pg_dump:*)",
+      "Bash(railway run:*)",
+      "Bash(railway connect:*)",
+      "Bash(railway shell:*)",
+      "Bash(railway variables:*)",
+      "Bash(vercel env pull:*)",
+      "Bash(sanity dataset export:*)",
       "Bash(gh pr create:*)",
       "Bash(gh pr merge:*)",
       "Bash(git push origin main:*)",
@@ -45,13 +71,37 @@
     "ask": [
       "Edit(.claude/settings.json)",
       "Edit(.claude/settings.local.json)",
-      "Edit(CLAUDE.md)"
+      "Edit(CLAUDE.md)",
+      "Edit(AGENTS.md)"
     ],
     "disableBypassPermissionsMode": "disable"
   },
   "sandbox": {
     "enabled": true,
     "failIfUnavailable": true,
-    "allowUnsandboxedCommands": false
+    "allowUnsandboxedCommands": false,
+    "excludedCommands": [
+      "supabase start",
+      "supabase stop",
+      "supabase status",
+      "supabase db reset",
+      "supabase test db",
+      "supabase gen types typescript --local"
+    ],
+    "network": {
+      "allowLocalBinding": true,
+      "allowedDomains": ["registry.npmjs.org"],
+      "deniedDomains": [
+        "*.supabase.co",
+        "*.supabase.com",
+        "*.railway.app",
+        "*.railway.com",
+        "*.rlwy.net",
+        "api.vercel.com",
+        "api.sanity.io",
+        "*.api.sanity.io",
+        "*.apicdn.sanity.io"
+      ]
+    }
   }
 }
