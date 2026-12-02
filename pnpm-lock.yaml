@@ -9,7 +9,7 @@ importers:
   .:
     devDependencies:
       '@biomejs/biome':
-        specifier: ~2.6.4
+        specifier: 2.6.4
         version: 2.6.4
       '@mittsstudio/biome-config':
         specifier: workspace:*
@@ -18,13 +18,13 @@ importers:
         specifier: workspace:*
         version: link:packages/tsconfig
       '@types/node':
-        specifier: ^26.0.0
+        specifier: 26.6.6
         version: 26.6.6
       '@types/react':
-        specifier: ^19.0.0
+        specifier: 19.3.0
         version: 19.3.0
       typescript:
-        specifier: ^7.0.2
+        specifier: 7.0.2
         version: 7.0.2
 
   packages/biome-config:
