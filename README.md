@@ -5,10 +5,10 @@ Shared tooling configs for studio projects, published to npm under
 one-line config, so a rule change is a version bump instead of an edit in
 every project.
 
-| Package                                              | Status                   |
-| ---------------------------------------------------- | ------------------------ |
-| [`@mittsstudio/tsconfig`](packages/tsconfig)         | 0.1.0, not yet published |
-| [`@mittsstudio/biome-config`](packages/biome-config) | 0.1.0, not yet published |
+| Package                                              | npm                                                                                                                       |
+| ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| [`@mittsstudio/tsconfig`](packages/tsconfig)         | [![npm](https://img.shields.io/npm/v/@mittsstudio/tsconfig)](https://www.npmjs.com/package/@mittsstudio/tsconfig)         |
+| [`@mittsstudio/biome-config`](packages/biome-config) | [![npm](https://img.shields.io/npm/v/@mittsstudio/biome-config)](https://www.npmjs.com/package/@mittsstudio/biome-config) |
 
 ## Development
 

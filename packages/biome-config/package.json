@@ -3,6 +3,10 @@
   "version": "0.1.0",
   "description": "Shared Biome config for Mitts Studio projects",
   "license": "MIT",
+  "homepage": "https://github.com/mittsstudio/configs/tree/main/packages/biome-config#readme",
+  "bugs": {
+    "url": "https://github.com/mittsstudio/configs/issues"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/mittsstudio/configs.git",

@@ -1,5 +1,7 @@
 # @mittsstudio/tsconfig
 
+[![npm](https://img.shields.io/npm/v/@mittsstudio/tsconfig)](https://www.npmjs.com/package/@mittsstudio/tsconfig)
+
 Shared TypeScript configs.
 
 ```sh

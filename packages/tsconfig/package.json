@@ -3,6 +3,10 @@
   "version": "0.1.0",
   "description": "Shared TypeScript configs for Mitts Studio projects",
   "license": "MIT",
+  "homepage": "https://github.com/mittsstudio/configs/tree/main/packages/tsconfig#readme",
+  "bugs": {
+    "url": "https://github.com/mittsstudio/configs/issues"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/mittsstudio/configs.git",
