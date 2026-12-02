@@ -4,6 +4,9 @@
     "commit": "",
     "pr": ""
   },
+  "env": {
+    "VERCEL_CONFIG_DIR_PATH": "/tmp/claude/no-vercel-config"
+  },
   "permissions": {
     "deny": [
       "Read(**/.env)",
