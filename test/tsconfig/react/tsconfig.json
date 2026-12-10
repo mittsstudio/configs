@@ -1,0 +1,4 @@
+{
+  "extends": "@mittsstudio/tsconfig/react.json",
+  "include": ["*.ts", "*.tsx"]
+}
