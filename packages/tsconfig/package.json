@@ -1,6 +1,6 @@
 {
   "name": "@mittsstudio/tsconfig",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Shared TypeScript configs for Mitts Studio projects",
   "license": "MIT",
   "homepage": "https://github.com/mittsstudio/configs/tree/main/packages/tsconfig#readme",
