@@ -1,3 +1,4 @@
 import { readFileSync } from "node:fs";
-export const port = Number(process.env["PORT"] ?? 3000);
+import { fallbackPort } from "./port.ts";
+export const port = Number(process.env["PORT"] ?? fallbackPort);
 export const read = (path: string) => readFileSync(path, "utf8");
